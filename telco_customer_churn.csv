@@ -1,0 +1,101 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,Contract,MonthlyCharges,TotalCharges,Churn
+CUST001,Male,0,Yes,No,1,Yes,No,DSL,Month-to-month,30,315.0,Yes
+CUST002,Female,1,No,Yes,2,No,Yes,Fiber optic,One year,31,325.5,No
+CUST003,Male,0,Yes,No,3,Yes,No,No,Two year,32,336.0,Yes
+CUST004,Female,1,No,Yes,4,No,Yes,DSL,Month-to-month,33,346.5,No
+CUST005,Male,0,Yes,No,5,Yes,No,Fiber optic,One year,34,357.0,Yes
+CUST006,Female,1,No,Yes,6,No,Yes,No,Two year,35,367.5,No
+CUST007,Male,0,Yes,No,7,Yes,No,DSL,Month-to-month,36,378.0,Yes
+CUST008,Female,1,No,Yes,8,No,Yes,Fiber optic,One year,37,388.5,No
+CUST009,Male,0,Yes,No,9,Yes,No,No,Two year,38,399.0,Yes
+CUST010,Female,1,No,Yes,10,No,Yes,DSL,Month-to-month,39,409.5,No
+CUST011,Male,0,Yes,No,11,Yes,No,Fiber optic,One year,40,420.0,Yes
+CUST012,Female,1,No,Yes,12,No,Yes,No,Two year,41,430.5,No
+CUST013,Male,0,Yes,No,13,Yes,No,DSL,Month-to-month,42,441.0,Yes
+CUST014,Female,1,No,Yes,14,No,Yes,Fiber optic,One year,43,451.5,No
+CUST015,Male,0,Yes,No,15,Yes,No,No,Two year,44,462.0,Yes
+CUST016,Female,1,No,Yes,16,No,Yes,DSL,Month-to-month,45,472.5,No
+CUST017,Male,0,Yes,No,17,Yes,No,Fiber optic,One year,46,483.0,Yes
+CUST018,Female,1,No,Yes,18,No,Yes,No,Two year,47,493.5,No
+CUST019,Male,0,Yes,No,19,Yes,No,DSL,Month-to-month,48,504.0,Yes
+CUST020,Female,1,No,Yes,20,No,Yes,Fiber optic,One year,49,514.5,No
+CUST021,Male,0,Yes,No,21,Yes,No,No,Two year,50,525.0,Yes
+CUST022,Female,1,No,Yes,22,No,Yes,DSL,Month-to-month,51,535.5,No
+CUST023,Male,0,Yes,No,23,Yes,No,Fiber optic,One year,52,546.0,Yes
+CUST024,Female,1,No,Yes,24,No,Yes,No,Two year,53,556.5,No
+CUST025,Male,0,Yes,No,25,Yes,No,DSL,Month-to-month,54,567.0,Yes
+CUST026,Female,1,No,Yes,26,No,Yes,Fiber optic,One year,55,577.5,No
+CUST027,Male,0,Yes,No,27,Yes,No,No,Two year,56,588.0,Yes
+CUST028,Female,1,No,Yes,28,No,Yes,DSL,Month-to-month,57,598.5,No
+CUST029,Male,0,Yes,No,29,Yes,No,Fiber optic,One year,58,609.0,Yes
+CUST030,Female,1,No,Yes,30,No,Yes,No,Two year,59,619.5,No
+CUST031,Male,0,Yes,No,31,Yes,No,DSL,Month-to-month,60,630.0,Yes
+CUST032,Female,1,No,Yes,32,No,Yes,Fiber optic,One year,61,640.5,No
+CUST033,Male,0,Yes,No,33,Yes,No,No,Two year,62,651.0,Yes
+CUST034,Female,1,No,Yes,34,No,Yes,DSL,Month-to-month,63,661.5,No
+CUST035,Male,0,Yes,No,35,Yes,No,Fiber optic,One year,64,672.0,Yes
+CUST036,Female,1,No,Yes,36,No,Yes,No,Two year,65,682.5,No
+CUST037,Male,0,Yes,No,37,Yes,No,DSL,Month-to-month,66,693.0,Yes
+CUST038,Female,1,No,Yes,38,No,Yes,Fiber optic,One year,67,703.5,No
+CUST039,Male,0,Yes,No,39,Yes,No,No,Two year,68,714.0,Yes
+CUST040,Female,1,No,Yes,40,No,Yes,DSL,Month-to-month,69,724.5,No
+CUST041,Male,0,Yes,No,41,Yes,No,Fiber optic,One year,70,735.0,Yes
+CUST042,Female,1,No,Yes,42,No,Yes,No,Two year,71,745.5,No
+CUST043,Male,0,Yes,No,43,Yes,No,DSL,Month-to-month,72,756.0,Yes
+CUST044,Female,1,No,Yes,44,No,Yes,Fiber optic,One year,73,766.5,No
+CUST045,Male,0,Yes,No,45,Yes,No,No,Two year,74,777.0,Yes
+CUST046,Female,1,No,Yes,46,No,Yes,DSL,Month-to-month,75,787.5,No
+CUST047,Male,0,Yes,No,47,Yes,No,Fiber optic,One year,76,798.0,Yes
+CUST048,Female,1,No,Yes,48,No,Yes,No,Two year,77,808.5,No
+CUST049,Male,0,Yes,No,49,Yes,No,DSL,Month-to-month,78,819.0,Yes
+CUST050,Female,1,No,Yes,50,No,Yes,Fiber optic,One year,79,829.5,No
+CUST051,Male,0,Yes,No,51,Yes,No,No,Two year,80,840.0,Yes
+CUST052,Female,1,No,Yes,52,No,Yes,DSL,Month-to-month,81,850.5,No
+CUST053,Male,0,Yes,No,53,Yes,No,Fiber optic,One year,82,861.0,Yes
+CUST054,Female,1,No,Yes,54,No,Yes,No,Two year,83,871.5,No
+CUST055,Male,0,Yes,No,55,Yes,No,DSL,Month-to-month,84,882.0,Yes
+CUST056,Female,1,No,Yes,56,No,Yes,Fiber optic,One year,85,892.5,No
+CUST057,Male,0,Yes,No,57,Yes,No,No,Two year,86,903.0,Yes
+CUST058,Female,1,No,Yes,58,No,Yes,DSL,Month-to-month,87,913.5,No
+CUST059,Male,0,Yes,No,59,Yes,No,Fiber optic,One year,88,924.0,Yes
+CUST060,Female,1,No,Yes,60,No,Yes,No,Two year,89,934.5,No
+CUST061,Male,0,Yes,No,61,Yes,No,DSL,Month-to-month,90,945.0,Yes
+CUST062,Female,1,No,Yes,62,No,Yes,Fiber optic,One year,91,955.5,No
+CUST063,Male,0,Yes,No,63,Yes,No,No,Two year,92,966.0,Yes
+CUST064,Female,1,No,Yes,64,No,Yes,DSL,Month-to-month,93,976.5,No
+CUST065,Male,0,Yes,No,65,Yes,No,Fiber optic,One year,94,987.0,Yes
+CUST066,Female,1,No,Yes,66,No,Yes,No,Two year,95,997.5,No
+CUST067,Male,0,Yes,No,67,Yes,No,DSL,Month-to-month,96,1008.0,Yes
+CUST068,Female,1,No,Yes,68,No,Yes,Fiber optic,One year,97,1018.5,No
+CUST069,Male,0,Yes,No,69,Yes,No,No,Two year,98,1029.0,Yes
+CUST070,Female,1,No,Yes,70,No,Yes,DSL,Month-to-month,99,1039.5,No
+CUST071,Male,0,Yes,No,71,Yes,No,Fiber optic,One year,100,1050.0,Yes
+CUST072,Female,1,No,Yes,72,No,Yes,No,Two year,101,1060.5,No
+CUST073,Male,0,Yes,No,73,Yes,No,DSL,Month-to-month,102,1071.0,Yes
+CUST074,Female,1,No,Yes,74,No,Yes,Fiber optic,One year,103,1081.5,No
+CUST075,Male,0,Yes,No,75,Yes,No,No,Two year,104,1092.0,Yes
+CUST076,Female,1,No,Yes,76,No,Yes,DSL,Month-to-month,105,1102.5,No
+CUST077,Male,0,Yes,No,77,Yes,No,Fiber optic,One year,106,1113.0,Yes
+CUST078,Female,1,No,Yes,78,No,Yes,No,Two year,107,1123.5,No
+CUST079,Male,0,Yes,No,79,Yes,No,DSL,Month-to-month,108,1134.0,Yes
+CUST080,Female,1,No,Yes,80,No,Yes,Fiber optic,One year,109,1144.5,No
+CUST081,Male,0,Yes,No,81,Yes,No,No,Two year,110,1155.0,Yes
+CUST082,Female,1,No,Yes,82,No,Yes,DSL,Month-to-month,111,1165.5,No
+CUST083,Male,0,Yes,No,83,Yes,No,Fiber optic,One year,112,1176.0,Yes
+CUST084,Female,1,No,Yes,84,No,Yes,No,Two year,113,1186.5,No
+CUST085,Male,0,Yes,No,85,Yes,No,DSL,Month-to-month,114,1197.0,Yes
+CUST086,Female,1,No,Yes,86,No,Yes,Fiber optic,One year,115,1207.5,No
+CUST087,Male,0,Yes,No,87,Yes,No,No,Two year,116,1218.0,Yes
+CUST088,Female,1,No,Yes,88,No,Yes,DSL,Month-to-month,117,1228.5,No
+CUST089,Male,0,Yes,No,89,Yes,No,Fiber optic,One year,118,1239.0,Yes
+CUST090,Female,1,No,Yes,90,No,Yes,No,Two year,119,1249.5,No
+CUST091,Male,0,Yes,No,91,Yes,No,DSL,Month-to-month,120,1260.0,Yes
+CUST092,Female,1,No,Yes,92,No,Yes,Fiber optic,One year,121,1270.5,No
+CUST093,Male,0,Yes,No,93,Yes,No,No,Two year,122,1281.0,Yes
+CUST094,Female,1,No,Yes,94,No,Yes,DSL,Month-to-month,123,1291.5,No
+CUST095,Male,0,Yes,No,95,Yes,No,Fiber optic,One year,124,1302.0,Yes
+CUST096,Female,1,No,Yes,96,No,Yes,No,Two year,125,1312.5,No
+CUST097,Male,0,Yes,No,97,Yes,No,DSL,Month-to-month,126,1323.0,Yes
+CUST098,Female,1,No,Yes,98,No,Yes,Fiber optic,One year,127,1333.5,No
+CUST099,Male,0,Yes,No,99,Yes,No,No,Two year,128,1344.0,Yes
+CUST100,Female,1,No,Yes,100,No,Yes,DSL,Month-to-month,129,1354.5,No
